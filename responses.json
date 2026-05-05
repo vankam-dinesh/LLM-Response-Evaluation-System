@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What is AI?",
+        "answer": "AI is the simulation of human intelligence by machines."
+    },
+    {
+        "question": "2+2?",
+        "answer": "4"
+    },
+    {
+        "question": "Explain Python",
+        "answer": "Python is a versatile language used in web, data science, and AI."
+    }
+]
